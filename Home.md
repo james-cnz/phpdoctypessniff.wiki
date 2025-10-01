@@ -3,6 +3,8 @@ PHPDoc types sniff
 
 This is a basic PHPDoc types checker, that checks types are well formed and conform to native types (if any), and optionally that they conform to PSR-5.  It may be useful if you have a PHP project with a lot of the old-style `include` or `require` constructs, rather than `use`, that would make configuring a proper static checker (like PHPStan or Psalm) difficult.  It's a plugin for PHP CodeSniffer (PHPCS).
 
+It doesn't support global constants or PHP 8.4 getters and setters.
+
 Use
 ---
 
